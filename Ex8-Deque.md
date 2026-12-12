@@ -1,5 +1,5 @@
 # Ex8 Deque
-## DATE:12.12.2026
+## DATE: 12.12.2026
 ## AIM:
 To write a C function to count the number of elements present in the deque.
 
